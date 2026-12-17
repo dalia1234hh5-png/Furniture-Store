@@ -8,6 +8,11 @@ body {
   font-weight: 600;
   /* margin: 0; */
   background-color: #f7ead7;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #f7f4ee;
+  background-image: radial-gradient(rgba(43, 42, 26, 0.14) 1px, transparent 1px);
+  background-size: 24px 24px;
 } 
 
 img {
@@ -217,8 +222,8 @@ header nav div{
 .Shop{
   display: flex;
   flex-direction: column;
-  align-items: center;      /* يوسّطهم في المنتصف؛ استخدمي flex-start لليسار */
-  text-align: center;       /* يوسّط نص الجملة الثانية أيضاً */
+  align-items: center;     
+  text-align: center;      
   gap: 10px;
   padding-top: 30px;
   /* padding-bottom: 0px; */
@@ -359,7 +364,7 @@ header nav div{
 
 .product-img {
   width: 100%;
-  height: 315px; /* أقصر شوي من 370px مع الحفاظ على الطول الأنيق */
+  height: 315px; 
   overflow: hidden;
   flex-shrink: 0;
 }
@@ -427,6 +432,7 @@ header nav div{
   overflow: hidden;
   background-color: #2B2A1A;
   border-radius: 16px;
+  
 }
 
 .video iframe {
@@ -438,7 +444,6 @@ header nav div{
   min-height: 100%;
   transform: translate(-50%, -50%);
   pointer-events: none;
-  z-index: 0;
 }
 
 .video-overlay {
@@ -455,7 +460,7 @@ header nav div{
 }
 
 .video-box {
-  background-color: #4A2E1B;
+  background-color: #d3b593;
   border: 1px solid rgba(250, 246, 240, 0.22);
   padding: 24px 30px;
   border-radius: 16px;
@@ -468,13 +473,13 @@ header nav div{
   font-size: 32px;
   font-weight: 500;
   margin: 0 0 8px 0;
-  color: #FFFFFF;
+  color: #2B2A1A;
 }
 
 .video-overlay .overlay-desc {
   font-size: 14px;
   font-weight: 400;
-  color: #F5F2EC;
+  color: #2B2A1A;
   max-width: 500px;
   margin: 0 auto 18px auto;
   padding: 0;
@@ -483,8 +488,8 @@ header nav div{
 
 .custom-design-btn {
   display: inline-block;
-  background-color: #D98200;
-  color: #1F1A11;
+  background-color: #2B2A1A;
+  color: #fff;
   text-decoration: none;
   font-size: 12px;
   font-weight: 700;
@@ -495,9 +500,10 @@ header nav div{
 }
 
 .custom-design-btn:hover {
-  background-color: #C27400;
+  background-color: #291a03;
   transform: translateY(-2px);
 }
+
 /*                                                              قسم اراء الزباىن     */
 
 .Customers{
@@ -506,9 +512,8 @@ header nav div{
   padding-bottom: 50px;
 }
 
-
 .Customers .Customers-Photo{
- font-size: 48px;
+  font-size: 48px;
   font-weight: 700;
   color: #2B2A1A;
   margin: 0 0 8px 0;
@@ -525,13 +530,11 @@ header nav div{
   line-height: 1.3;
 }
 
-
 .xx{
-display: flex;
+  display: flex;
   gap: 25px;
-  overflow: hidden;
-  will-change: transform;
 }
+
 .xb{
   flex: 0 0 calc((100% - 75px) / 4);
   height: 260px;
@@ -542,12 +545,10 @@ display: flex;
 }
 
 
-  /*                                  قسم الجودة والمميزات           */
+  /*                                                                  قسم الجودة والمميزات           */
 
 .Featured {
   padding: 100px 20px;
-
-  background-color: #ffffff;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 40px;
@@ -555,15 +556,12 @@ display: flex;
   align-items: start;
 }
 
-
 .Featured  div {
   max-width: 1100px;
-  margin: 0 auto;
-   display: flex;
+  display: flex;
   flex-direction: column;
   align-items: center;
 }
-
 
 .Featured  div img {
   width: 48px;
@@ -588,19 +586,15 @@ display: flex;
 }
 
 
-
 /*                                                            footer */ 
 
 .wooden-footer {
   background-color: #2B2A1A;
   color: #FAF6F0;
   padding: 70px 6% 28px;
-  /* font-family: 'Playfair Display', serif; */
 }
 
 .footer-container {
-  /* max-width: 1280px; */
-  /* margin: 0 auto; */
   display: grid;
   grid-template-columns: 1.4fr 1fr 1fr 1.5fr;
   gap: 40px;
@@ -609,11 +603,9 @@ display: flex;
 }
 
 .footer-logo {
-  /* background-color: #F3ECE0; */
   filter: drop-shadow(0 0 8px rgba(250, 246, 240, 0.14));
   border-radius: 20px;
-  /* filter: brightness(1.2); */
-  display: inline-block;
+  /* display: inline-block; */
   margin-bottom: 14px;
 }
 
@@ -634,8 +626,6 @@ display: flex;
   font-size: 14px; 
   margin-bottom: 8px;
 }
-
-/*                                                                     العمود الثاني  */
 
 .footer-col h4 {
   color: #C89666;
@@ -677,7 +667,6 @@ display: flex;
   align-items: center;
   gap: 10px;
   flex-wrap: wrap;
-  /* إذا ضاقت المساحة (مثل الشاشات الصغيرة)، يسمح للزر بالنزول لسطر جديد تحت حقل الإيميل بدلاً من أن ينضغط أو يخرج عن الإطار. */
 }
 
 .newsletter-form input {
@@ -721,54 +710,6 @@ display: flex;
   color: rgba(250, 246, 240, 0.72);
   letter-spacing: 0.5px;
 }
-
-/*                              زر الارجاع */
-.scroll-top-btn {
-  position: fixed;
-  bottom: 28px;
-  right: 28px;
-  width: 46px;
-  height: 46px;
-  border-radius: 50%;
-  border: 1px solid rgba(250, 246, 240, 0.25);
-  background-color: #6B401D;
-  color: #FAF6F0;
-  font-size: 20px;
-  cursor: pointer;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
-  z-index: 990;
-
-  /* إخفاء الزر في بداية الصفحة */
-  opacity: 0;
-  visibility: hidden;
-  transform: translateY(12px);
-  transition: all 0.3s ease;
-}
-
-/* إظهار الزر عند النزول */
-.scroll-top-btn.show {
-  opacity: 1;
-  visibility: visible;
-  transform: translateY(0);
-}
-
-.scroll-top-btn:hover {
-  background-color: #2B2A1A;
-  transform: translateY(-3px);
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 /*                                                                           صفحة Living Room */
@@ -1534,5 +1475,186 @@ img, video, svg {
 
   .cat-overlay span {
     font-size: 14px;
+  }
+
+  /* 4. قسم Best Sellers (.Best, .slider-window, .products-grid, .product-card) على الجوال */
+  .Best {
+    padding-top: 50px;
+    padding-bottom: 30px;
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .Best .Best-Sellers {
+    font-size: 30px;
+    line-height: 1.2;
+  }
+
+  .Best .Discover {
+    font-size: 13px;
+    padding: 0 8px;
+  }
+
+  .slider-window {
+    width: 100%;
+    padding: 10px 4px 20px;
+  }
+
+  .products-grid {
+    gap: 14px;
+  }
+
+  .product-card {
+    width: 210px;
+    border-radius: 14px;
+  }
+
+  .product-img {
+    height: 220px;
+  }
+
+  .product-info h3 {
+    font-size: 16px;
+  }
+
+  .price {
+    font-size: 14px;
+    padding-bottom: 10px;
+  }
+
+  /* 5. قسم الفيديو (.showcase-video, .video, .video-box) على الجوال */
+  .showcase-video p {
+    font-size: 30px;
+    padding-top: 60px;
+    padding-bottom: 28px;
+    padding-left: 12px;
+    padding-right: 12px;
+    line-height: 1.2;
+  }
+
+  .video {
+    width: 94%;
+    height: 360px;
+    border-radius: 14px;
+  }
+
+  .video-overlay {
+    padding: 14px;
+  }
+
+  .video-box {
+    padding: 18px 20px;
+    border-radius: 14px;
+    max-width: 100%;
+  }
+
+  .video-overlay h3 {
+    font-size: 24px;
+    line-height: 1.25;
+  }
+
+  .video-overlay .overlay-desc {
+    font-size: 13px;
+    margin-bottom: 14px;
+  }
+
+  .custom-design-btn {
+    padding: 10px 20px;
+    font-size: 11px;
+  }
+
+
+  /* 7. قسم الميزات (.Featured) على الجوال */
+  .Featured {
+    padding: 55px 16px;
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .Featured div {
+    max-width: 100%;
+  }
+
+  .Featured div img {
+    width: 42px;
+    height: 42px;
+    margin-bottom: 12px;
+  }
+
+  .o {
+    font-size: 1rem;
+    margin-bottom: 6px;
+  }
+
+  .oo {
+    font-size: 0.85rem;
+    max-width: 300px;
+  }
+  
+
+  /* 8. الفوتر (.wooden-footer) على الجوال - عمودين متناسقين */
+  .wooden-footer {
+    padding: 44px 18px 22px;
+  }
+
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px 20px;
+    padding-bottom: 28px;
+    text-align: left;
+  }
+
+  /* أول بلوك (اللوجو والوصف والتواصل) وبلوك النشرة البريدية ياخدوا صف كامل ليضلوا واضحين */
+  .footer-container > div:first-child,
+  .footer-newsletter {
+    grid-column: 1 / -1;
+  }
+
+  .footer-desc {
+    max-width: 100%;
+    margin-bottom: 14px;
+  }
+
+  .footer-contact {
+    padding: 0;
+    margin: 0;
+  }
+
+  .footer-col h4 {
+    font-size: 15px;
+    margin-bottom: 12px;
+  }
+
+  .footer-col ul li {
+    margin-bottom: 9px;
+  }
+
+  .footer-col ul li a {
+    font-size: 13.5px;
+  }
+
+  .newsletter-form {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 8px;
+  }
+
+  .newsletter-form input {
+    flex: 1;
+    width: auto;
+    height: 42px;
+    padding: 0 14px;
+    font-size: 13px;
+  }
+
+  .newsletter-form button {
+    height: 42px;
+    padding: 0 18px;
+    font-size: 12px;
+    flex-shrink: 0;
+  }
+
+  .footer-bottom {
+    margin-top: 18px;
   }
 }
