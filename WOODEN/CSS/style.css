@@ -1,27 +1,35 @@
-
-
-* {
+/* * {
   box-sizing: border-box;
-}
+} */
 
 body {
-  margin: 100px;
-  font-size: 24px;    /* خط Caveat يبدو صغيراً في الحجم العادي، فتكبيره يوضّح منحنياته */
+  /* margin: 100px; */
+  font-size: 24px;   
   font-weight: 600;
-  margin: 0;
-  
-  background-color: #fcfaf8;
- 
+  /* margin: 0; */
+  background-color: #f7ead7;
 } 
 
 img {
   max-width: 100%;
 }
+
+a{
+  text-decoration: none;
+  color: #512E0F;
+}
+/* 
+.container { 
+  width: 80%;
+  margin: 0 auto
+} */
+
+/* الناف تاع الموقع */
 .logo{
   display: block;
-  height: 68px;          /* تكبير اللوجو ليظهر بوضوح وتفاصيله */
+  height: 68px;         
   width: auto;
-  object-fit: contain;
+  /* object-fit: contain; */
   transition: transform 0.3s ease;
 }
 
@@ -29,46 +37,31 @@ img {
   transform: scale(1.03);
 }
 
-.container { 
-  width: 80%;
-  margin: 0 auto
-}
-
-
-a{
-  text-decoration: none;
-  color: #512E0F;
-}
-
-
-
-/* الناف تاع الموقع */
 nav{
- position: fixed;
+  position: fixed;
   top: 18px;
   left: 50%;
   transform: translateX(-50%);
-  width: calc(100% - 48px);
-  max-width: 1240px;
+  width: 96%;
+  margin: 0 auto;
+  max-width: 1240px; 
   height: 82px;
   padding: 0 32px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  /* درجة رملية دافئة تتطابق مع ألوان الموقع وتبرز اللوجو */
   background-color: rgba(218, 206, 184, 0.88);
   backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  /* -webkit-backdrop-filter: blur(14px); */
   border: 1px solid rgba(107, 64, 29, 0.25);
   border-radius: 50px;
   box-shadow: 0 12px 30px rgba(43, 42, 26, 0.12);
   z-index: 100;
-  transition: all 0.35s ease;
 }
+
 header nav div{
  justify-content: space-between;
   padding: 10px 40px;
- 
 }
 
 .nav-link {
@@ -122,18 +115,7 @@ header nav div{
   transform: translateY(-3px) rotate(-6deg);
 }
 
-
-/*                            سلة الناف                 */
-.cart-icon-btn {
-  background-color: #2B2A1A;
-  color: #FAF6F0;
-  border: none;
-  padding: 8px 16px;
-  border-radius: 999px;
-  cursor: pointer;
-  font-size: 14px;
-}
-
+/*                                                      صورة الموقع  */
 .hero-glass {
   position: relative;
   width: 100%;
@@ -151,10 +133,9 @@ header nav div{
   width: 100%;
   height: 100%;
   object-fit: cover;
-  z-index: 0;
+  /* z-index: 0; */
 }
 
-/* بطاقة شفافة بإبداع: تدرج ضوئي ناعم + تمويه خفيف جداً يبرز الكلام دون حجب الصورة */
 .glass-panel {
   position: relative;
   z-index: 2;
@@ -169,7 +150,6 @@ header nav div{
     rgba(247, 244, 238, 0) 100%
   );
   backdrop-filter: blur(4px);
-  -webkit-backdrop-filter: blur(4px);
   border: 1px solid rgba(255, 255, 255, 0.28);
   transition: transform 0.3s ease, border-color 0.3s ease;
 }
@@ -226,31 +206,22 @@ header nav div{
 }
 
 
+
+/*                                                                  قسم الكاتالوق  */
+.Catalog {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 80px 24px;
+}
+
 .Shop{
- display: flex;
+  display: flex;
   flex-direction: column;
   align-items: center;      /* يوسّطهم في المنتصف؛ استخدمي flex-start لليسار */
   text-align: center;       /* يوسّط نص الجملة الثانية أيضاً */
   gap: 10px;
   padding-top: 30px;
-  padding-bottom: 40px;
-  
-}
-
-.Shop p {
-  margin: 0 ;
-  line-height: 1.3  ;
-}
-/*                                                                  قسم الكاتالوق  */
-.Catalog {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 70px 24px;
-}
-
-.Shop {
-  text-align: center;
-  margin-bottom: 42px;
+  /* padding-bottom: 0px; */
 }
 
 .Shop .shop-title {
@@ -261,7 +232,7 @@ header nav div{
 }
 
 .Shop .Explore {
-  margin: 0;
+  margin: 0; 
   font-size: 14px;
   color: rgba(43, 42, 26, 0.72);
 }
@@ -290,7 +261,6 @@ header nav div{
   height: 100%;
   object-fit: cover;
   display: block;
-  border-radius: 0; /* لإلغاء الدائرة القديمة إذا كانت معرفة سابقاً */
   transition: transform 0.45s ease;
 }
 
@@ -330,18 +300,6 @@ header nav div{
   transform: translateX(4px);
 }
 
-/* تجاوب الشاشات المتوسطة والصغيرة
-@media (max-width: 992px) {
-  .categories {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
-
-@media (max-width: 600px) {
-  .categories {
-    grid-template-columns: repeat(2, 1fr);
-  }
-} */
 
 /*                                                      قسم المنتجات الاكثر مبيعا  */
 .Best {
@@ -1461,54 +1419,120 @@ img, video, svg {
   height: auto;
 }
 
-/* 2. تجاوب الجوال في مكان واحد (أقل من 768px) */
+
+
+
+
+
+
+
+
 @media (max-width: 768px) {
-  header, nav, .navbar, section, .Catalog {
-    padding-left: 16px;
-    padding-right: 16px;
+  /* 1. قسم الـ nav (بيشتغل على كل الصفحات اللي فيها nav) */
+  nav {
+    top: 10px;
+    width: 94%;
+    height: auto;
+    min-height: 60px;
+    padding: 8px 12px;
+    border-radius: 28px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .logo {
+    height: 42px;
+  }
+
+  header nav div {
+    padding: 4px 8px;
+  }
+
+  .nav-link {
+    gap: 4px;
+    padding: 4px;
+    max-width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-link a {
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+
+  .social-bar {
+    gap: 6px;
+  }
+
+  .social-bar a {
+    width: 30px;
+    height: 30px;
+    font-size: 13px;
   }
 
   .hero-glass {
     height: auto;
-    min-height: 75vh;
-    padding-top: 95px;
-    padding-bottom: 36px;
+    min-height: 85vh;
+    padding: 110px 16px 28px;
   }
 
   .glass-panel {
-    width: 100%;
-    padding: 18px 12px;
+    padding: 24px 20px;
+    border-radius: 22px;
+    max-width: 100%;
   }
 
   .glass-title {
-    font-size: 32px;
+    font-size: 30px;
+    margin-bottom: 10px;
   }
 
   .glass-desc {
     font-size: 14px;
-    max-width: 100%;
+    line-height: 1.55;
+    margin-bottom: 18px;
   }
 
-  .product-card, .xb, .category-card {
-    min-width: 230px;
-    max-width: 85vw;
-    flex-shrink: 0;
+  .glass-btn {
+    padding: 11px 22px;
+    font-size: 11px;
+  }
+  
+ /* 3. قسم الكتالوج والأقسام (.Catalog, .Shop, .categories, .cat-box) على الجوال */
+  .Catalog {
+    padding: 50px 14px;
   }
 
-  .details-box {
-    width: 94%;
-    max-height: 88vh;
-    overflow-y: auto;
-    flex-direction: column;
+  .Shop {
+    padding-top: 15px;
   }
 
-  .details-actions {
-    flex-direction: column;
-    gap: 10px;
+  .Shop .shop-title {
+    font-size: 26px;
   }
 
-  .cart-drawer {
-    width: 100%;
-    max-width: 100%;
+  .Shop .Explore {
+    font-size: 13px;
+  }
+
+  .categories {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .cat-box {
+    height: 190px;
+    border-radius: 14px;
+  }
+
+  .cat-overlay {
+    padding: 12px;
+  }
+
+  .cat-overlay span {
+    font-size: 14px;
   }
 }
