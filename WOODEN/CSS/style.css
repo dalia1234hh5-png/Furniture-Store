@@ -1,12 +1,15 @@
-/* * {
+* {
   box-sizing: border-box;
-} */
+}
+
+html, body {
+  overflow-x: clip;
+}
 
 body {
-  /* margin: 100px; */
   font-size: 24px;   
   font-weight: 600;
-  /* margin: 0; */
+  margin: 0;
   background-color: #f7ead7;
   min-height: 100vh;
   margin: 0;
@@ -23,13 +26,8 @@ a{
   text-decoration: none;
   color: #512E0F;
 }
-/* 
-.container { 
-  width: 80%;
-  margin: 0 auto
-} */
 
-/* الناف تاع الموقع */
+/*                                                                   الناف تاع الموقع */
 .logo{
   display: block;
   height: 68px;         
@@ -226,7 +224,6 @@ header nav div{
   text-align: center;      
   gap: 10px;
   padding-top: 30px;
-  /* padding-bottom: 0px; */
 }
 
 .Shop .shop-title {
@@ -314,7 +311,7 @@ header nav div{
 }
 
 .Best .Best-Sellers {
-  font-size: 48px;
+  font-size: 36px;
   font-weight: 700;
   color: #2B2A1A;
   margin: 0 0 8px 0;
@@ -332,7 +329,7 @@ header nav div{
 }
 
 .slider-window {
-  width: 1115px; /* يعرض 4 بطاقات فقط (4×260 + 3×25) */
+  width: 1115px;  
   max-width: 100%;
   margin: 0 auto;
   overflow: hidden;
@@ -343,7 +340,7 @@ header nav div{
   display: flex;
   flex-wrap: nowrap;
   gap: 25px;
-  align-items: flex-start; /* يمنع تمدد الكرت لأسفل */
+  align-items: flex-start;  
   will-change: transform;
 }
 
@@ -413,7 +410,7 @@ header nav div{
 
 /*                                                                  قسم الفيديو */
 .showcase-video p {
-  font-size: 48px;
+  font-size: 46px;
   font-weight: 700;
   color: #2B2A1A;
   margin: 0 0 8px 0;
@@ -712,7 +709,7 @@ header nav div{
 }
 
 
-/*                                                                           صفحة Living Room */
+/*                                                                           Living Room */
 
 .living-section {
   margin-top: 100px;
@@ -876,7 +873,7 @@ header nav div{
 
 .cart-backdrop {
   position: fixed;
-  /* inset: 0; */
+  inset: 0;
   background: rgba(0, 0, 0, 0.45);
   display: none;
   z-index: 9995;
@@ -1118,6 +1115,7 @@ header nav div{
 
 .visit-us h2,
 .contact-form-box h2 {
+  font-family: 'Playfair Display', serif;  
   font-weight: 600;
   color: #4a3219;
   margin-bottom: 16px;
@@ -1293,7 +1291,7 @@ header nav div{
 
 
 @media (max-width: 768px) {
-  /* 1. قسم الـ nav (بيشتغل على كل الصفحات اللي فيها nav) */
+ 
   nav {
     top: 10px;
     width: 94%;
@@ -1364,7 +1362,7 @@ header nav div{
     font-size: 11px;
   }
   
- /* 3. قسم الكتالوج والأقسام (.Catalog, .Shop, .categories, .cat-box) على الجوال */
+ /* الكتالوج والأقسام */
   .Catalog {
     padding: 50px 14px;
   }
@@ -1401,7 +1399,7 @@ header nav div{
     font-size: 14px;
   }
 
-  /* 4. قسم Best Sellers (.Best, .slider-window, .products-grid, .product-card) على الجوال */
+  /*  Best Sellers  */
   .Best {
     padding-top: 50px;
     padding-bottom: 30px;
@@ -1446,7 +1444,7 @@ header nav div{
     padding-bottom: 10px;
   }
 
-  /* 5. قسم الفيديو (.showcase-video, .video, .video-box) على الجوال */
+  /*           قسم الفيديو */
   .showcase-video p {
     font-size: 30px;
     padding-top: 60px;
@@ -1488,7 +1486,7 @@ header nav div{
   }
 
 
-  /* 7. قسم الميزات (.Featured) على الجوال */
+  /*  . قسم الميزات  */
   .Featured {
     padding: 55px 16px;
     grid-template-columns: 1fr;
@@ -1516,7 +1514,7 @@ header nav div{
   }
   
 
-  /* 8. الفوتر (.wooden-footer) على الجوال - عمودين متناسقين */
+  /*  الفوتر (.wooden-footer)  */
   .wooden-footer {
     padding: 44px 18px 22px;
   }
@@ -1528,7 +1526,6 @@ header nav div{
     text-align: left;
   }
 
-  /* أول بلوك (اللوجو والوصف والتواصل) وبلوك النشرة البريدية ياخدوا صف كامل ليضلوا واضحين */
   .footer-container > div:first-child,
   .footer-newsletter {
     grid-column: 1 / -1;
