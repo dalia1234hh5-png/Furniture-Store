@@ -1,4 +1,5 @@
-// 1. سلايدر المنتجات (.products-grid)
+
+
 const grid = document.querySelector(".products-grid");
 if (grid) {
   function rotateCards() {
@@ -21,7 +22,10 @@ if (grid) {
   grid.addEventListener("mouseleave", function () { loopInterval = setInterval(rotateCards, 1400); });
 }
 
-// 2. سلايدر القسم الثاني (.xx)
+
+
+
+
 const xx = document.querySelector(".xx");
 if (xx) {
   function rotateXb() {
@@ -44,7 +48,10 @@ if (xx) {
   xx.addEventListener("mouseleave", function () { xbInterval = setInterval(rotateXb, 1400); });
 }
 
-// 4. سلة التسوق (إضافة، تعديل كمية، حذف، مجموع كلي، وإتمام شراء)
+
+
+
+
 document.addEventListener("DOMContentLoaded", function () {
   let cart = JSON.parse(localStorage.getItem("cart")) || [];
 
@@ -164,9 +171,9 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 
-/* =========================================================
-   5. نافذة تفاصيل المنتج عند الضغط على البطاقة
-   ========================================================= */
+
+
+
 document.addEventListener("DOMContentLoaded", function () {
   document.body.insertAdjacentHTML(
     "beforeend",
